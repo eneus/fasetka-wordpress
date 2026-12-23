@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "fasetka/viewer",
+	"title": "3D model",
+	"category": "media",
+	"description": "A 3D file the visitor can turn and zoom: STL, STEP, OBJ, GLB, FBX and more.",
+	"keywords": [ "3d", "stl", "step", "glb", "fasetka" ],
+	"textdomain": "fasetka-3d-viewer",
+	"attributes": {
+		"id": { "type": "number" },
+		"url": { "type": "string" },
+		"popup": { "type": "boolean", "default": false },
+		"linkText": { "type": "string", "default": "" },
+		"theme": { "type": "string", "default": "" },
+		"color": { "type": "string" },
+		"background": { "type": "string" },
+		"height": { "type": "number", "default": 0 },
+		"autorotate": { "type": "boolean", "default": false },
+		"grid": { "type": "boolean", "default": false },
+		"loadOnClick": { "type": "boolean", "default": false },
+		"controls": { "type": "array", "items": { "type": "string" } }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"example": {},
+	"editorScript": "fasetka-3d-viewer-block",
+	"script": "fasetka-3d-viewer"
+}

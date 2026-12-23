@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Fasetka 3D Viewer 1.0.0\n"
+"Language: \n"
+"PO-Revision-Date: 2026-12-23 12:00+0000\n"
+"Last-Translator: Fasetka\n"
+"Language-Team: Fasetka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Buttons"
+msgstr ""
+
+msgid "3D model"
+msgstr ""
+
+msgid "Upload a 3D file or choose one from the media library: STL, STEP, OBJ, GLB, FBX, 3MF, PLY."
+msgstr ""
+
+msgid "Replace"
+msgstr ""
+
+msgid "View"
+msgstr ""
+
+msgid "Show a link that opens the model over the page"
+msgstr ""
+
+msgid "Link text"
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "As on the visitor's device"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Height in pixels (0 = by the width)"
+msgstr ""
+
+msgid "Turn by itself"
+msgstr ""
+
+msgid "Grid with sizes"
+msgstr ""
+
+msgid "Load only after a click"
+msgstr ""
+
+msgid "Colours"
+msgstr ""
+
+msgid "Model without its own colours"
+msgstr ""
+
+msgid "Background"
+msgstr ""
+
+msgid "Sides"
+msgstr ""
+
+msgid "Look: solid, wireframe, X-ray"
+msgstr ""
+
+msgid "Colour"
+msgstr ""
+
+msgid "Grid"
+msgstr ""
+
+msgid "Turning"
+msgstr ""
+
+msgid "Zoom"
+msgstr ""
+
+msgid "Screenshot"
+msgstr ""
+
+msgid "Download the file"
+msgstr ""
+
+msgid "About the model"
+msgstr ""
+
+msgid "First view"
+msgstr ""
+
+msgid "Full screen"
+msgstr ""
+
+msgid "View in 3D"
+msgstr ""
+
+msgid "The file opens in a \"3D model\" tab on the product's page."
+msgstr ""
+
+msgid "Choose a 3D file"
+msgstr ""
