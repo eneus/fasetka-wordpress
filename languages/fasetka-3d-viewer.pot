@@ -116,3 +116,7 @@ msgstr ""
 
 msgid "Choose a 3D file"
 msgstr ""
+
+#: fasetka-3d-viewer.php
+msgid "Transparent: no background, the page shows through"
+msgstr ""

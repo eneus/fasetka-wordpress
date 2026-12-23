@@ -4,7 +4,7 @@ Tags: 3d viewer, stl, step, glb, woocommerce
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,7 +18,7 @@ Upload a 3D file to the media library, add the "3D model" block, and visitors ca
 * A view on the page, or a link that opens the model over it.
 * WooCommerce: choose a file in the product's data and the product gets a "3D model" tab.
 * Choose the buttons visitors get: sides, wireframe and X-ray, colour, material, section, taking apart, measuring, grid, turning, zoom, screenshot, download.
-* Theme, colours, height, slow turning, a grid with sizes: one, two or three planes.
+* Theme, colours, a transparent background, height, slow turning, a grid with sizes: one, two or three planes.
 * The shortcode `[fasetka src="https://example.com/part.stl"]` for classic themes and page builders.
 
 The viewer is free, for shops and companies too. It shows a small Fasetka mark in the corner of the view.
@@ -47,6 +47,9 @@ On a network of sites (multisite) the network administrator adds the extension u
 Its .mtl file and pictures must have the same names and lie in the same folder. The media library puts files into folders by month and renames repeated names, so a single GLB file is easier.
 
 == Changelog ==
+
+= 1.0.2 =
+* A transparent view: the page shows through.
 
 = 1.0.1 =
 * Choose the planes of the grid: X, Y, Z.

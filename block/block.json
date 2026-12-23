@@ -15,6 +15,7 @@
 		"theme": { "type": "string", "default": "" },
 		"color": { "type": "string" },
 		"background": { "type": "string" },
+		"transparent": { "type": "boolean", "default": false },
 		"height": { "type": "number", "default": 0 },
 		"autorotate": { "type": "boolean", "default": false },
 		"grid": { "type": "boolean", "default": false },

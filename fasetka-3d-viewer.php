@@ -3,7 +3,7 @@
  * Plugin Name:       Fasetka 3D Viewer
  * Plugin URI:        https://fasetka.com/embed
  * Description:       Shows STL, STEP, OBJ, GLB, FBX and other 3D files on your pages and in WooCommerce products. Pick a file in the media library, no code.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Fasetka
@@ -101,6 +101,7 @@ add_action(
 					'color'      => __( 'Colours', 'fasetka-3d-viewer' ),
 					'model'      => __( 'Model without its own colours', 'fasetka-3d-viewer' ),
 					'background' => __( 'Background', 'fasetka-3d-viewer' ),
+					'clear'      => __( 'Transparent: no background, the page shows through', 'fasetka-3d-viewer' ),
 					'default'    => fasetka_3d_link_text(),
 				),
 			)
@@ -138,7 +139,7 @@ function fasetka_3d_link_text() {
 /**
  * The viewer or the link. Same names as in the block (block.json).
  *
- * @param array $a url, id, popup, linkText, theme, color, background, height, autorotate, grid, planes (a list of x, y, z), loadOnClick, controls (a list).
+ * @param array $a url, id, popup, linkText, theme, color, background, transparent, height, autorotate, grid, planes (a list of x, y, z), loadOnClick, controls (a list).
  * @return string HTML
  */
 function fasetka_3d_html( $a ) {
@@ -159,6 +160,9 @@ function fasetka_3d_html( $a ) {
 		if ( $value ) {
 			$options[ $name ] = $value;
 		}
+	}
+	if ( ! empty( $a['transparent'] ) ) {
+		$options['background'] = 'transparent';
 	}
 	foreach ( array( 'autorotate', 'grid' ) as $name ) {
 		if ( ! empty( $a[ $name ] ) ) {
@@ -238,6 +242,7 @@ function fasetka_3d_shortcode( $atts ) {
 		$a[ $name ] = wp_validate_boolean( $a[ $name ] );
 	}
 	$a['loadOnClick'] = 'click' === $a['load'];
+	$a['transparent'] = 'transparent' === strtolower( trim( $a['background'] ) );
 	$names            = wp_parse_list( strtolower( $a['controls'] ) );
 	if ( in_array( 'all', $names, true ) ) {
 		$names = array_keys( fasetka_3d_buttons() );

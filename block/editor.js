@@ -40,6 +40,7 @@
 					__nextHasNoMarginBottom: true, __next40pxDefaultSize: true, label: t.height, value: a.height, min: 0, max: 1200, step: 10,
 					onChange: ( height ) => setAttributes( { height: height || 0 } ),
 				} ),
+				! a.popup && toggle( 'transparent', t.clear ),
 				toggle( 'autorotate', t.autorotate ),
 				toggle( 'grid', t.grid ),
 				a.grid && el( components.Flex, { justify: 'flex-start', gap: 6, style: { marginBottom: '16px' } },
@@ -73,6 +74,7 @@
 		}
 		const viewer = { src: a.url };
 		for ( const name of [ 'theme', 'color', 'background' ] ) if ( a[ name ] ) viewer[ name ] = a[ name ];
+		if ( a.transparent ) viewer.background = 'transparent';
 		for ( const name of [ 'autorotate', 'grid' ] ) if ( a[ name ] ) viewer[ name ] = '1';
 		if ( a.grid && a.planes ) viewer.grid = a.planes.join( ' ' ) || 'false';
 		if ( a.controls ) viewer.controls = a.controls.join( ' ' ) || 'false';

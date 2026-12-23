@@ -116,3 +116,7 @@ msgstr "Файл відкриється у вкладці «3D-модель» н
 
 msgid "Choose a 3D file"
 msgstr "Вибрати 3D-файл"
+
+#: fasetka-3d-viewer.php
+msgid "Transparent: no background, the page shows through"
+msgstr "Прозоро: без тла, видно сторінку"
