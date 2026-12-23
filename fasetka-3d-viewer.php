@@ -3,7 +3,7 @@
  * Plugin Name:       Fasetka 3D Viewer
  * Plugin URI:        https://fasetka.com/embed
  * Description:       Shows STL, STEP, OBJ, GLB, FBX and other 3D files on your pages and in WooCommerce products. Pick a file in the media library, no code.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Fasetka
@@ -138,7 +138,7 @@ function fasetka_3d_link_text() {
 /**
  * The viewer or the link. Same names as in the block (block.json).
  *
- * @param array $a url, id, popup, linkText, theme, color, background, height, autorotate, grid, loadOnClick, controls (a list).
+ * @param array $a url, id, popup, linkText, theme, color, background, height, autorotate, grid, planes (a list of x, y, z), loadOnClick, controls (a list).
  * @return string HTML
  */
 function fasetka_3d_html( $a ) {
@@ -163,6 +163,14 @@ function fasetka_3d_html( $a ) {
 	foreach ( array( 'autorotate', 'grid' ) as $name ) {
 		if ( ! empty( $a[ $name ] ) ) {
 			$options[ $name ] = '1';
+		}
+	}
+	if ( isset( $options['grid'], $a['planes'] ) && is_array( $a['planes'] ) ) {
+		$planes = array_intersect( array( 'x', 'y', 'z' ), $a['planes'] );
+		if ( $planes ) {
+			$options['grid'] = implode( ' ', $planes );
+		} else {
+			unset( $options['grid'] );
 		}
 	}
 	// Not set: the viewer's usual three. An empty list: no buttons.
@@ -193,7 +201,7 @@ function fasetka_3d_html( $a ) {
 	return sprintf( '<fasetka-viewer%s><a href="%s">%s</a></fasetka-viewer>', $attrs, $url, esc_html( $text ) );
 }
 
-/** [fasetka src="…" popup text="…" theme="dark" color="#E0763A" background="#fff" height="400" autorotate grid controls="views modes full"] */
+/** [fasetka src="…" popup text="…" theme="dark" color="#E0763A" background="#fff" height="400" autorotate grid="x y z" controls="views modes full"] */
 function fasetka_3d_shortcode( $atts ) {
 	$atts = (array) $atts;
 	foreach ( array( 'popup', 'autorotate', 'grid' ) as $name ) {   // written without a value
@@ -222,6 +230,10 @@ function fasetka_3d_shortcode( $atts ) {
 	);
 	$a['url']      = $a['src'];
 	$a['linkText'] = $a['text'];
+	$planes = array_intersect( array( 'x', 'y', 'z' ), wp_parse_list( strtolower( 'all' === $a['grid'] ? 'x y z' : $a['grid'] ) ) );
+	if ( $planes ) {   // grid without them: the viewer's own two
+		$a['planes'] = $planes;
+	}
 	foreach ( array( 'popup', 'autorotate', 'grid' ) as $name ) {
 		$a[ $name ] = wp_validate_boolean( $a[ $name ] );
 	}

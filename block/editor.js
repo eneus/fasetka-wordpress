@@ -12,6 +12,7 @@
 		const byAddress = ( url ) => setAttributes( { url, id: undefined } );
 
 		const buttons = a.controls || [ 'info', 'reset', 'full' ];   // the viewer's own choice
+		const planes = a.planes || [ 'x', 'z' ];   // the same
 
 		if ( ! a.url ) {
 			return el( 'div', props, el( blockEditor.MediaPlaceholder, {
@@ -41,6 +42,11 @@
 				} ),
 				toggle( 'autorotate', t.autorotate ),
 				toggle( 'grid', t.grid ),
+				a.grid && el( components.Flex, { justify: 'flex-start', gap: 6, style: { marginBottom: '16px' } },
+					[ 'x', 'y', 'z' ].map( ( name ) => el( components.CheckboxControl, {
+						__nextHasNoMarginBottom: true, key: name, label: name.toUpperCase(), checked: planes.includes( name ),
+						onChange: ( on ) => setAttributes( { planes: [ 'x', 'y', 'z' ].filter( ( n ) => ( n === name ? on : planes.includes( n ) ) ) } ),
+					} ) ) ),
 				! a.popup && toggle( 'loadOnClick', t.load )
 			),
 			el( components.PanelBody, { title: t.buttons, initialOpen: false },
@@ -68,6 +74,7 @@
 		const viewer = { src: a.url };
 		for ( const name of [ 'theme', 'color', 'background' ] ) if ( a[ name ] ) viewer[ name ] = a[ name ];
 		for ( const name of [ 'autorotate', 'grid' ] ) if ( a[ name ] ) viewer[ name ] = '1';
+		if ( a.grid && a.planes ) viewer.grid = a.planes.join( ' ' ) || 'false';
 		if ( a.controls ) viewer.controls = a.controls.join( ' ' ) || 'false';
 		if ( a.height ) viewer.style = { height: a.height + 'px', aspectRatio: 'auto' };
 		return el( 'div', props, settings, toolbar,

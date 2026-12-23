@@ -18,6 +18,7 @@
 		"height": { "type": "number", "default": 0 },
 		"autorotate": { "type": "boolean", "default": false },
 		"grid": { "type": "boolean", "default": false },
+		"planes": { "type": "array", "items": { "type": "string" } },
 		"loadOnClick": { "type": "boolean", "default": false },
 		"controls": { "type": "array", "items": { "type": "string" } }
 	},
