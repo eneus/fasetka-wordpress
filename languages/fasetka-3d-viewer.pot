@@ -99,6 +99,9 @@ msgstr ""
 msgid "Download the file"
 msgstr ""
 
+msgid "In your room (AR, on a phone)"
+msgstr ""
+
 msgid "About the model"
 msgstr ""
 

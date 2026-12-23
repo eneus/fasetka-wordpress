@@ -99,6 +99,9 @@ msgstr "Знімок"
 msgid "Download the file"
 msgstr "Завантажити файл"
 
+msgid "In your room (AR, on a phone)"
+msgstr "У кімнаті (AR, на телефоні)"
+
 msgid "About the model"
 msgstr "Про модель"
 

@@ -11,7 +11,7 @@
 		const pick = ( media ) => media && media.url && ! media.url.startsWith( 'blob:' ) && setAttributes( { url: media.url, id: media.id } );
 		const byAddress = ( url ) => setAttributes( { url, id: undefined } );
 
-		const buttons = a.controls || [ 'info', 'reset', 'full' ];   // the viewer's own choice
+		const buttons = a.controls || [ 'ar', 'info', 'reset', 'full' ];   // the viewer's own choice
 		const planes = a.planes || [ 'x', 'z' ];   // the same
 
 		if ( ! a.url ) {

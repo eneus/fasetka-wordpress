@@ -4,7 +4,7 @@ Tags: 3d viewer, stl, step, glb, woocommerce
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,9 @@ On a network of sites (multisite) the network administrator adds the extension u
 Its .mtl file and pictures must have the same names and lie in the same folder. The media library puts files into folders by month and renames repeated names, so a single GLB file is easier.
 
 == Changelog ==
+
+= 1.0.3 =
+* AR on a phone: visitors put the model in their room through the camera.
 
 = 1.0.2 =
 * A transparent view: the page shows through.

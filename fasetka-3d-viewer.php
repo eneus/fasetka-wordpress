@@ -3,7 +3,7 @@
  * Plugin Name:       Fasetka 3D Viewer
  * Plugin URI:        https://fasetka.com/embed
  * Description:       Shows STL, STEP, OBJ, GLB, FBX and other 3D files on your pages and in WooCommerce products. Pick a file in the media library, no code.
- * Version:           1.0.2
+ * Version:           1.0.3
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Fasetka
@@ -126,6 +126,7 @@ function fasetka_3d_buttons() {
 		'zoom'       => __( 'Zoom', 'fasetka-3d-viewer' ),
 		'shot'       => __( 'Screenshot', 'fasetka-3d-viewer' ),
 		'download'   => __( 'Download the file', 'fasetka-3d-viewer' ),
+		'ar'         => __( 'In your room (AR, on a phone)', 'fasetka-3d-viewer' ),
 		'info'       => __( 'About the model', 'fasetka-3d-viewer' ),
 		'reset'      => __( 'First view', 'fasetka-3d-viewer' ),
 		'full'       => __( 'Full screen', 'fasetka-3d-viewer' ),
