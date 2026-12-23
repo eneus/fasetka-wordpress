@@ -72,6 +72,18 @@ msgstr "Вигляд: суцільний, каркас, прозорий"
 msgid "Colour"
 msgstr "Колір"
 
+msgid "Material: metal, plastic, glass, rubber"
+msgstr "Матеріал: метал, пластик, скло, гума"
+
+msgid "Section"
+msgstr "Розріз"
+
+msgid "Take apart"
+msgstr "Розкласти на деталі"
+
+msgid "Measure"
+msgstr "Виміряти"
+
 msgid "Grid"
 msgstr "Сітка"
 

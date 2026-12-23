@@ -17,7 +17,7 @@ Upload a 3D file to the media library, add the "3D model" block, and visitors ca
 * Formats: STL, STEP, IGES, OBJ, GLB, 3MF, FBX, PLY, 3DS and Fasetka scenes.
 * A view on the page, or a link that opens the model over it.
 * WooCommerce: choose a file in the product's data and the product gets a "3D model" tab.
-* Choose the buttons visitors get: sides, wireframe and X-ray, colour, grid, turning, zoom, screenshot, download.
+* Choose the buttons visitors get: sides, wireframe and X-ray, colour, material, section, taking apart, measuring, grid, turning, zoom, screenshot, download.
 * Theme, colours, height, slow turning, a grid with sizes.
 * The shortcode `[fasetka src="https://example.com/part.stl"]` for classic themes and page builders.
 

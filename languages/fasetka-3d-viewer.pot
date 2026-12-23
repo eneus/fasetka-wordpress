@@ -72,6 +72,18 @@ msgstr ""
 msgid "Colour"
 msgstr ""
 
+msgid "Material: metal, plastic, glass, rubber"
+msgstr ""
+
+msgid "Section"
+msgstr ""
+
+msgid "Take apart"
+msgstr ""
+
+msgid "Measure"
+msgstr ""
+
 msgid "Grid"
 msgstr ""
 
